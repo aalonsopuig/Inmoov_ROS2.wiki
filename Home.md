@@ -12,6 +12,11 @@ The development and maintenance of this project are led by Alejandro Alonso Puig
 
 The InMoov ROS2 project focuses on creating a flexible, scalable, and maker-friendly robotic system capable of interacting with people through vision and speech. The system architecture is based on a distributed model, combining a central processing unit running ROS 2 with microcontroller subsystems that control the robot’s articulations.
 
+Demo video:
+
+[![Watch the video](https://img.youtube.com/vi/HUr0_2Sw4ho/0.jpg)](https://www.youtube.com/watch?v=HUr0_2Sw4ho)
+
+
 Key features include:
 
 - Modular hardware and software architecture  
